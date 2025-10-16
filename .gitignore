@@ -34,11 +34,15 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Project specific images (users need to add their own)
-apple.png
-appletongue.png
+# Images
+*png
+*jpeg
+*jpg
 
 # But keep example/documentation images if we add them later
 !example*.png
 !docs/*.png
 
+
+#venv
+.mediapipe-venv/

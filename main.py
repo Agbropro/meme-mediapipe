@@ -93,7 +93,8 @@ def main():
     4. Runs the main detection loop
     5. Handles cleanup on exit
     """
-    
+    normal_img = "rigby-normal.jpeg"
+    tongue_img = "rigby-tongue-out.jpeg"
     # ========================================================================
     # STEP 1: Load and prepare meme images
     # ========================================================================
@@ -103,21 +104,21 @@ def main():
     print("=" * 60)
     
     # Check if required image files exist
-    if not os.path.exists('apple.png'):
+    if not os.path.exists(normal_img):
         print("\n[ERROR] apple.png not found!")
         print("Please add this image to the project directory.")
         print("This image is displayed when tongue is NOT out.")
         return
     
-    if not os.path.exists('appletongue.png'):
+    if not os.path.exists(tongue_img):
         print("\n[ERROR] appletongue.png not found!")
         print("Please add this image to the project directory.")
         print("This image is displayed when tongue IS out.")
         return
     
     # Load images using OpenCV (images are loaded in BGR format)
-    apple_img = cv2.imread('apple.png')
-    appletongue_img = cv2.imread('appletongue.png')
+    apple_img = cv2.imread(normal_img)
+    appletongue_img = cv2.imread(tongue_img)
     
     # Verify images loaded successfully
     if apple_img is None or appletongue_img is None:
